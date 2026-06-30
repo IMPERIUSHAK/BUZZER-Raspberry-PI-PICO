@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+/home/netwalker/pico/buzz/build/CMakeFiles/picotoolBuild
+/home/netwalker/pico/buzz/build/CMakeFiles/picotoolBuild.rule
+/home/netwalker/pico/buzz/build/CMakeFiles/picotoolBuild-complete.rule
+/home/netwalker/pico/buzz/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/home/netwalker/pico/buzz/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/home/netwalker/pico/buzz/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/home/netwalker/pico/buzz/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/home/netwalker/pico/buzz/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/home/netwalker/pico/buzz/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/home/netwalker/pico/buzz/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/home/netwalker/pico/buzz/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule

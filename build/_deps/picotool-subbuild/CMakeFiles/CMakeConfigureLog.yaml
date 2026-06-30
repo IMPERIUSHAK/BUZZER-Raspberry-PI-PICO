@@ -1,0 +1,73 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:16 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/netwalker/pico/arm-gnu-toolchain-15.2.rel1-x86_64-arm-none-eabi/bin/"
+      - "/home/netwalker/.local/bin/"
+      - "/home/netwalker/.nvm/versions/node/v24.14.1/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/local/games/"
+      - "/usr/games/"
+      - "/home/netwalker/.dotnet/tools/"
+      - "/home/netwalker/flutter/bin/"
+      - "/home/netwalker/Android/Sdk/cmdline-tools/latest/bin/"
+      - "/home/netwalker/.pub-cache/bin/"
+    searched_directories:
+      - "/home/netwalker/pico/arm-gnu-toolchain-15.2.rel1-x86_64-arm-none-eabi/bin/uname"
+      - "/home/netwalker/.local/bin/uname"
+      - "/home/netwalker/.nvm/versions/node/v24.14.1/bin/uname"
+      - "/usr/local/sbin/uname"
+      - "/usr/sbin/uname"
+      - "/sbin/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/netwalker/pico/arm-gnu-toolchain-15.2.rel1-x86_64-arm-none-eabi/bin"
+        - "/home/netwalker/.local/bin"
+        - "/home/netwalker/.local/bin"
+        - "/home/netwalker/.nvm/versions/node/v24.14.1/bin"
+        - "/home/netwalker/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/local/games"
+        - "/usr/games"
+        - "/home/netwalker/.dotnet/tools"
+        - "/home/netwalker/flutter/bin"
+        - "/home/netwalker/Android/Sdk/cmdline-tools/latest/bin"
+        - "/home/netwalker/.pub-cache/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      The system is: Linux - 6.18.12+kali-amd64 - x86_64
+...
